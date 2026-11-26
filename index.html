@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Java Practice Exam</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="questions.js" defer></script>
+  <script src="controls.js" defer></script>
+  <script src="answer-key.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><strong>Practice Exam</strong><span>Introduction to Programming Using Java</span></header>
+  <div class="exam-bar"><span>Microsoft Technology Associate</span><span>98-388</span></div>
+  <main>
+    <div class="title-row"><h1 id="question-title">Question 1 of 58</h1><button id="review-toggle" type="button">Question list</button></div>
+    <nav id="question-list" aria-label="Questions" hidden></nav>
+    <p class="instructions">Use the original questions and answer keys from both Java reviewers.</p>
+    <section class="panel" aria-labelledby="question-title"><div id="question-content"></div></section>
+    <section class="panel" aria-labelledby="response-title"><h2 id="response-title">Answer Area</h2><div id="response-content"></div><button id="check-answer" type="button">Check Answer</button><div id="feedback" role="status" aria-live="polite"></div></section>
+    <section id="answer-panel" class="panel answer-panel" aria-label="Original answer" hidden><h2>Correct Answer</h2><div id="answer-content"></div></section>
+  </main>
+  <footer><button id="previous" type="button">&lt; Previous</button><button id="answer-toggle" type="button">Show Answer</button><span class="spacer"></span><button id="next" type="button">Next &gt;</button></footer>
+</body>
+</html>
